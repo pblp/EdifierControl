@@ -4,6 +4,8 @@ English | [Русский](README.ru.md) | [简体中文](README.zh-CN.md)
 
 Windows app for EDIFIER W820NB Plus headphones.
 
+support me on boosty - boosty.to/superminer1999
+
 ## Run
 
 `bin\EdifierControl.exe`
