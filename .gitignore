@@ -1,0 +1,13 @@
+# Build leftovers and local diagnostics
+bin/*_EdifierControl.exe
+probe/*.exe
+*.log
+settings.ini
+device-profile.txt
+
+# User-specific / IDE
+.vs/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
